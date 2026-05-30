@@ -1,0 +1,1 @@
+Implemented a Membership Inference Attack against a CIFAR-10 image classifier using shadow models and an attack model. The project investigates privacy leakage in machine learning systems and explores techniques for determining whether a sample was present in a model's training data.
